@@ -17,6 +17,15 @@
 | **Web & Admin** | HTML, CSS, JavaScript, WordPress, and SEO. |
 
 ### 📈 Career Highlights
+### AI Training Projects (2026)
+- **Agentic Workflow Design & QA (Fleet AI):** Authored production tasks, evaluated simulated environments, and conducted quality assurance reviews—earning "Top 10" QA designations and retention among the top 20% of contractors.
+- **AI Application Generation & Evaluation (Mercor):** Evaluated and compared end-to-end applications generated from user prompts, assessing functional execution, UI behavior, and prompt adherence alongside computer science reasoning tasks.
+- **Computer Vision & Robotics Annotation (Micro1 & Stellar AI):** Executed bounding box annotation for spatial data recognition alongside calibration and video annotation workflows for robotic arm analysis.
+- **Multimodal RLHF & Reasoning Evaluation (Outlier):** Conducted multimodal Reinforcement Learning from Human Feedback (RLHF) and rubric-based prompt engineering across complex model outputs.
+- **Audio Evaluation & Transcription (RWS & Outlier):** Evaluated and transcribed high-fidelity speech and audio datasets to ensure linguistic precision and acoustic model accuracy.
+- **Search Quality Evaluation (Invisible Technologies):** Performed search relevance rating, intent matching, and result quality assessments across search engine pipelines.
+
+### Prior Experience
 * **Freelance AI Data Specialist:** Improving algorithmic precision, user intent, and UX for search engine results.
 * **Kroger Corporation:** Managed debit/credit card transactions and provided 24/7 support for batch processing.
 * **IBM Corporation:** Developed assembler programs for communication display prototypes and tested early touch-screen technology.
